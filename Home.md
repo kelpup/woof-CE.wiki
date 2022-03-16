@@ -1,1 +1,1 @@
-This wikipedia is just a summary of stuff we learned trying to build off of existing Puppy Linux distributions.
+This wikipedia is just a summary of stuff we learned trying to build off of existing Puppy Linux distributions with Woof-CE.
