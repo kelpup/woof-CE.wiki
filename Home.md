@@ -1,1 +1,1 @@
-Welcome to the kelpup fork of woof-ce wiki!
+This wikipedia is just a summary of stuff we learned trying to build off of existing Puppy Linux distributions.
